@@ -1,0 +1,2449 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_fa10f701af56beefca9ec2333158e660 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet-dvf/0.3.0/leaflet-dvf.markers.min.js"></script>
+</head>
+<body>
+    
+    
+<div style="
+position: fixed;
+bottom: 50px; left: 50px; width: 250px;
+background-color: white;
+border:2px solid grey;
+z-index:9999;
+font-size:12px;
+padding:10px;">
+<b>Условные обозначения</b><br>
+🔵 Заповедники<br>
+🟢 Национальные парки<br>
+🟡 Заказники<br>
+🟤 Памятники природы<br>
+🔴 Рамсарские угодья<br>
+⭐ ЮНЕСКО<br>
+⚫ Столица
+</div>
+    
+            <div class="folium-map" id="map_fa10f701af56beefca9ec2333158e660" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_fa10f701af56beefca9ec2333158e660 = L.map(
+                "map_fa10f701af56beefca9ec2333158e660",
+                {
+                    center: [-9.19, -75.02],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_87bdf2b38157ae20a0f88821687e1f43 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_87bdf2b38157ae20a0f88821687e1f43.addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var circle_marker_7250c2d0435810c65a4625c8ff8ee05c = L.circleMarker(
+                [-5.3, -74.6],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_974b727dbf6a52b7835e054a8668ac80 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_047a8da20d00fcfb23d580ff9b99cb50 = $(`<div id="html_047a8da20d00fcfb23d580ff9b99cb50" style="width: 100.0%; height: 100.0%;">1. Pacaya-Samiria</div>`)[0];
+                popup_974b727dbf6a52b7835e054a8668ac80.setContent(html_047a8da20d00fcfb23d580ff9b99cb50);
+            
+        
+
+        circle_marker_7250c2d0435810c65a4625c8ff8ee05c.bindPopup(popup_974b727dbf6a52b7835e054a8668ac80)
+        ;
+
+        
+    
+    
+            var marker_c4516fd1af34e2c15062f831f4437a31 = L.marker(
+                [-5.3, -74.6],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_35482467c0b09f536b7261185eea3181 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                1\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_c4516fd1af34e2c15062f831f4437a31.setIcon(div_icon_35482467c0b09f536b7261185eea3181);
+            
+    
+            var circle_marker_0e753f855b55850588eabb7212e24342 = L.circleMarker(
+                [-13.85, -76.3],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_3b001ac525bad9171969161dfff07138 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7450db44dd364771d0d151b52caef8c7 = $(`<div id="html_7450db44dd364771d0d151b52caef8c7" style="width: 100.0%; height: 100.0%;">2. Paracas</div>`)[0];
+                popup_3b001ac525bad9171969161dfff07138.setContent(html_7450db44dd364771d0d151b52caef8c7);
+            
+        
+
+        circle_marker_0e753f855b55850588eabb7212e24342.bindPopup(popup_3b001ac525bad9171969161dfff07138)
+        ;
+
+        
+    
+    
+            var marker_dcd5875b442356f7b737d49679ac215d = L.marker(
+                [-13.85, -76.3],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_f35ff5a804f38d9ff57a528f13a90846 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                2\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_dcd5875b442356f7b737d49679ac215d.setIcon(div_icon_f35ff5a804f38d9ff57a528f13a90846);
+            
+    
+            var circle_marker_094ca400438d9cd8c31fa4cdee5fe955 = L.circleMarker(
+                [-12.8, -69.3],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_91249c2166c0a0dcfa266fa2c12dea43 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7d78b4aa470dd36e4e9d2d7005da2658 = $(`<div id="html_7d78b4aa470dd36e4e9d2d7005da2658" style="width: 100.0%; height: 100.0%;">3. Tambopata</div>`)[0];
+                popup_91249c2166c0a0dcfa266fa2c12dea43.setContent(html_7d78b4aa470dd36e4e9d2d7005da2658);
+            
+        
+
+        circle_marker_094ca400438d9cd8c31fa4cdee5fe955.bindPopup(popup_91249c2166c0a0dcfa266fa2c12dea43)
+        ;
+
+        
+    
+    
+            var marker_d6199685546a5c9404a616c599d34591 = L.marker(
+                [-12.8, -69.3],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_28d9a7444f3484c89ed89dc4db45d6b1 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                3\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_d6199685546a5c9404a616c599d34591.setIcon(div_icon_28d9a7444f3484c89ed89dc4db45d6b1);
+            
+    
+            var circle_marker_56bc2f754d3663947403f86eed6867b9 = L.circleMarker(
+                [-12.2, -71.7],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_5b0b7f6e711d331103e6030eb374ed49 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_519b55d712b55f2469427e338347a4d1 = $(`<div id="html_519b55d712b55f2469427e338347a4d1" style="width: 100.0%; height: 100.0%;">4. Manu</div>`)[0];
+                popup_5b0b7f6e711d331103e6030eb374ed49.setContent(html_519b55d712b55f2469427e338347a4d1);
+            
+        
+
+        circle_marker_56bc2f754d3663947403f86eed6867b9.bindPopup(popup_5b0b7f6e711d331103e6030eb374ed49)
+        ;
+
+        
+    
+    
+            var marker_ac5db1a0e1afff5aa55cd039f0f78aed = L.marker(
+                [-12.2, -71.7],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_7d585263d9db03c7b559fd36b9302f98 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                4\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_ac5db1a0e1afff5aa55cd039f0f78aed.setIcon(div_icon_7d585263d9db03c7b559fd36b9302f98);
+            
+    
+            var circle_marker_ad6207825800162d0b8b281e3f60c711 = L.circleMarker(
+                [-9.3, -77.6],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_9dace9605bee27c0a415a16feb2c90e8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_46feb807f15bc71b36662160179cb22c = $(`<div id="html_46feb807f15bc71b36662160179cb22c" style="width: 100.0%; height: 100.0%;">5. Huascarán</div>`)[0];
+                popup_9dace9605bee27c0a415a16feb2c90e8.setContent(html_46feb807f15bc71b36662160179cb22c);
+            
+        
+
+        circle_marker_ad6207825800162d0b8b281e3f60c711.bindPopup(popup_9dace9605bee27c0a415a16feb2c90e8)
+        ;
+
+        
+    
+    
+            var marker_4f8dbaa25227432e49f9a3868dbcc11a = L.marker(
+                [-9.3, -77.6],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_59a4aa6a0396d4a983ddf14c8c605f3b = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                5\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_4f8dbaa25227432e49f9a3868dbcc11a.setIcon(div_icon_59a4aa6a0396d4a983ddf14c8c605f3b);
+            
+    
+            var circle_marker_59fe27ceae9886e5c9aba0d3f4cd7b62 = L.circleMarker(
+                [-3.8, -80.3],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_cc916ab7c10f2813ba2e09188c9b2926 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6d83621ca182d2aea99f8b722b7059f0 = $(`<div id="html_6d83621ca182d2aea99f8b722b7059f0" style="width: 100.0%; height: 100.0%;">6. Nor Oeste</div>`)[0];
+                popup_cc916ab7c10f2813ba2e09188c9b2926.setContent(html_6d83621ca182d2aea99f8b722b7059f0);
+            
+        
+
+        circle_marker_59fe27ceae9886e5c9aba0d3f4cd7b62.bindPopup(popup_cc916ab7c10f2813ba2e09188c9b2926)
+        ;
+
+        
+    
+    
+            var marker_ce15c8534f74fdbc4ee41f483d670bea = L.marker(
+                [-3.8, -80.3],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_551285f3020a056ec61a374ffe140283 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                6\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_ce15c8534f74fdbc4ee41f483d670bea.setIcon(div_icon_551285f3020a056ec61a374ffe140283);
+            
+    
+            var circle_marker_21838c2fd0303f7d05b240a39dae426e = L.circleMarker(
+                [-10.6, -75.3],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_95b6bd22bb9e609ead2cf1492f2c29d6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0b432d6c679735ed826b441af81de8db = $(`<div id="html_0b432d6c679735ed826b441af81de8db" style="width: 100.0%; height: 100.0%;">7. Oxapampa</div>`)[0];
+                popup_95b6bd22bb9e609ead2cf1492f2c29d6.setContent(html_0b432d6c679735ed826b441af81de8db);
+            
+        
+
+        circle_marker_21838c2fd0303f7d05b240a39dae426e.bindPopup(popup_95b6bd22bb9e609ead2cf1492f2c29d6)
+        ;
+
+        
+    
+    
+            var marker_3f1ad7a0eade4977f81d7dc97b8c7886 = L.marker(
+                [-10.6, -75.3],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_536a11cbc1f1ad5f5b6fc3dd6c6ae990 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                7\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_3f1ad7a0eade4977f81d7dc97b8c7886.setIcon(div_icon_536a11cbc1f1ad5f5b6fc3dd6c6ae990);
+            
+    
+            var circle_marker_c6f23f68d82ab8ffa382cd30659174ff = L.circleMarker(
+                [-11.8, -73.5],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_9d713f2c30ed5b5421c0c2a52102a4cb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_47cb54aa82e4ef52d42e847aa247142f = $(`<div id="html_47cb54aa82e4ef52d42e847aa247142f" style="width: 100.0%; height: 100.0%;">8. Otishi</div>`)[0];
+                popup_9d713f2c30ed5b5421c0c2a52102a4cb.setContent(html_47cb54aa82e4ef52d42e847aa247142f);
+            
+        
+
+        circle_marker_c6f23f68d82ab8ffa382cd30659174ff.bindPopup(popup_9d713f2c30ed5b5421c0c2a52102a4cb)
+        ;
+
+        
+    
+    
+            var marker_b9e5a1c6be2f9858fd4e55bcfcaaf6cb = L.marker(
+                [-11.8, -73.5],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_19c74e64e6a54dd5297e17c994bfbea6 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                8\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_b9e5a1c6be2f9858fd4e55bcfcaaf6cb.setIcon(div_icon_19c74e64e6a54dd5297e17c994bfbea6);
+            
+    
+            var regular_polygon_marker_8391651f8eb949a39d5fdc2e040b106b = new L.RegularPolygonMarker(
+                [-9.3, -77.6],
+                {
+  "stroke": true,
+  "color": "green",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "green",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 8,
+  "numberOfSides": 3,
+  "rotation": 0,
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_4db0d43f59a7c8101e65f6ecdebe02e0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8cf95ace13d11b588119af39232f3251 = $(`<div id="html_8cf95ace13d11b588119af39232f3251" style="width: 100.0%; height: 100.0%;">9. Huascarán</div>`)[0];
+                popup_4db0d43f59a7c8101e65f6ecdebe02e0.setContent(html_8cf95ace13d11b588119af39232f3251);
+            
+        
+
+        regular_polygon_marker_8391651f8eb949a39d5fdc2e040b106b.bindPopup(popup_4db0d43f59a7c8101e65f6ecdebe02e0)
+        ;
+
+        
+    
+    
+            var marker_dc3ef8df7b976330f442c061e7897a39 = L.marker(
+                [-9.3, -77.6],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_3201a3413b60c19ded073b983f934960 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                9\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_dc3ef8df7b976330f442c061e7897a39.setIcon(div_icon_3201a3413b60c19ded073b983f934960);
+            
+    
+            var regular_polygon_marker_6067266feceaa2e88a94c0666e844fec = new L.RegularPolygonMarker(
+                [-12.2, -71.7],
+                {
+  "stroke": true,
+  "color": "green",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "green",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 8,
+  "numberOfSides": 3,
+  "rotation": 0,
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_f846e994976db9bb119bd7197fa69faf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_66a14311d30cd8c83d267d3c3be45235 = $(`<div id="html_66a14311d30cd8c83d267d3c3be45235" style="width: 100.0%; height: 100.0%;">10. Manu</div>`)[0];
+                popup_f846e994976db9bb119bd7197fa69faf.setContent(html_66a14311d30cd8c83d267d3c3be45235);
+            
+        
+
+        regular_polygon_marker_6067266feceaa2e88a94c0666e844fec.bindPopup(popup_f846e994976db9bb119bd7197fa69faf)
+        ;
+
+        
+    
+    
+            var marker_872b911b25c959a6c226cf9331c089ac = L.marker(
+                [-12.2, -71.7],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_e5fe58c96f0cd72c3375d3c475350136 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                10\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_872b911b25c959a6c226cf9331c089ac.setIcon(div_icon_e5fe58c96f0cd72c3375d3c475350136);
+            
+    
+            var regular_polygon_marker_0caba51d9d720d02db556c5ed0dae731 = new L.RegularPolygonMarker(
+                [-7.8, -75.9],
+                {
+  "stroke": true,
+  "color": "green",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "green",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 8,
+  "numberOfSides": 3,
+  "rotation": 0,
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_2c9337a34c9a47612524888fa2cc22bd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b56c81f0ca9058dde1a790ccb0951f68 = $(`<div id="html_b56c81f0ca9058dde1a790ccb0951f68" style="width: 100.0%; height: 100.0%;">11. Cordillera Azul</div>`)[0];
+                popup_2c9337a34c9a47612524888fa2cc22bd.setContent(html_b56c81f0ca9058dde1a790ccb0951f68);
+            
+        
+
+        regular_polygon_marker_0caba51d9d720d02db556c5ed0dae731.bindPopup(popup_2c9337a34c9a47612524888fa2cc22bd)
+        ;
+
+        
+    
+    
+            var marker_dd8b555bd4b804f170dd0e9d3c95dc40 = L.marker(
+                [-7.8, -75.9],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_51e2450bc6b6b5690dfc760235e27371 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                11\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_dd8b555bd4b804f170dd0e9d3c95dc40.setIcon(div_icon_51e2450bc6b6b5690dfc760235e27371);
+            
+    
+            var regular_polygon_marker_92b7c7d06e6760cc40bf3eaecd4ca6e6 = new L.RegularPolygonMarker(
+                [-10.5, -71.0],
+                {
+  "stroke": true,
+  "color": "green",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "green",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 8,
+  "numberOfSides": 3,
+  "rotation": 0,
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_0e7984a404cd6454e85301da629de892 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1265514ebf2ceed306f825d0289e4402 = $(`<div id="html_1265514ebf2ceed306f825d0289e4402" style="width: 100.0%; height: 100.0%;">12. Alto Purús</div>`)[0];
+                popup_0e7984a404cd6454e85301da629de892.setContent(html_1265514ebf2ceed306f825d0289e4402);
+            
+        
+
+        regular_polygon_marker_92b7c7d06e6760cc40bf3eaecd4ca6e6.bindPopup(popup_0e7984a404cd6454e85301da629de892)
+        ;
+
+        
+    
+    
+            var marker_dcbdbd77bd8c46acd36d6563fd2f1ba0 = L.marker(
+                [-10.5, -71.0],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_10e69024f7c0c328801a46255b4d9d5e = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                12\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_dcbdbd77bd8c46acd36d6563fd2f1ba0.setIcon(div_icon_10e69024f7c0c328801a46255b4d9d5e);
+            
+    
+            var regular_polygon_marker_d10b705ac256899015f5be075c4f4067 = new L.RegularPolygonMarker(
+                [-13.5, -69.5],
+                {
+  "stroke": true,
+  "color": "green",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "green",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 8,
+  "numberOfSides": 3,
+  "rotation": 0,
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_35b8541394f9f60fd92d1051a39e108b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2d999c10512f2f94aaca8373f3220e86 = $(`<div id="html_2d999c10512f2f94aaca8373f3220e86" style="width: 100.0%; height: 100.0%;">13. Bahuaja-Sonene</div>`)[0];
+                popup_35b8541394f9f60fd92d1051a39e108b.setContent(html_2d999c10512f2f94aaca8373f3220e86);
+            
+        
+
+        regular_polygon_marker_d10b705ac256899015f5be075c4f4067.bindPopup(popup_35b8541394f9f60fd92d1051a39e108b)
+        ;
+
+        
+    
+    
+            var marker_56f4e9369d9fdfd0423799357b39634c = L.marker(
+                [-13.5, -69.5],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_13786c0eeff761280899dec70f6a0d5c = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                13\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_56f4e9369d9fdfd0423799357b39634c.setIcon(div_icon_13786c0eeff761280899dec70f6a0d5c);
+            
+    
+            var regular_polygon_marker_e872ce230d708c67b52d81f504fd4ed7 = new L.RegularPolygonMarker(
+                [-2.8, -72.3],
+                {
+  "stroke": true,
+  "color": "green",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "green",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 8,
+  "numberOfSides": 3,
+  "rotation": 0,
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_c254dfb14752edee4ca0bcf0ccdad14d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_adff4567ebf9d4d5e63d9813bfddc176 = $(`<div id="html_adff4567ebf9d4d5e63d9813bfddc176" style="width: 100.0%; height: 100.0%;">14. Yaguas</div>`)[0];
+                popup_c254dfb14752edee4ca0bcf0ccdad14d.setContent(html_adff4567ebf9d4d5e63d9813bfddc176);
+            
+        
+
+        regular_polygon_marker_e872ce230d708c67b52d81f504fd4ed7.bindPopup(popup_c254dfb14752edee4ca0bcf0ccdad14d)
+        ;
+
+        
+    
+    
+            var marker_9fa1d7212a7a6f980ded617a0e58ce47 = L.marker(
+                [-2.8, -72.3],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_b8fbb23cdbbcb42d2e394c15f2c11e9d = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                14\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_9fa1d7212a7a6f980ded617a0e58ce47.setIcon(div_icon_b8fbb23cdbbcb42d2e394c15f2c11e9d);
+            
+    
+            var regular_polygon_marker_ff88b11f1f55a3875ee8bd64ab885738 = new L.RegularPolygonMarker(
+                [-7.5, -73.9],
+                {
+  "stroke": true,
+  "color": "green",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "green",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 8,
+  "numberOfSides": 3,
+  "rotation": 0,
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_c6795a2fd27da1845773869aa9873bd4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4c2aaa65cb35ff7ef600237fdbf90403 = $(`<div id="html_4c2aaa65cb35ff7ef600237fdbf90403" style="width: 100.0%; height: 100.0%;">15. Sierra del Divisor</div>`)[0];
+                popup_c6795a2fd27da1845773869aa9873bd4.setContent(html_4c2aaa65cb35ff7ef600237fdbf90403);
+            
+        
+
+        regular_polygon_marker_ff88b11f1f55a3875ee8bd64ab885738.bindPopup(popup_c6795a2fd27da1845773869aa9873bd4)
+        ;
+
+        
+    
+    
+            var marker_cfccf46aacc83772b69bea5882bf12f2 = L.marker(
+                [-7.5, -73.9],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_3b1be313b9b2c905b8c7d1a9beaf03b4 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                15\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_cfccf46aacc83772b69bea5882bf12f2.setIcon(div_icon_3b1be313b9b2c905b8c7d1a9beaf03b4);
+            
+    
+            var regular_polygon_marker_2cd2bb46a86412ed37865121919c37a8 = new L.RegularPolygonMarker(
+                [-7.8, -77.3],
+                {
+  "stroke": true,
+  "color": "green",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "green",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 8,
+  "numberOfSides": 3,
+  "rotation": 0,
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_fc63bec8c17a096a62b96750a67cc9c9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7e624bb2da22fce508ef838de6c5a2ef = $(`<div id="html_7e624bb2da22fce508ef838de6c5a2ef" style="width: 100.0%; height: 100.0%;">16. Río Abiseo</div>`)[0];
+                popup_fc63bec8c17a096a62b96750a67cc9c9.setContent(html_7e624bb2da22fce508ef838de6c5a2ef);
+            
+        
+
+        regular_polygon_marker_2cd2bb46a86412ed37865121919c37a8.bindPopup(popup_fc63bec8c17a096a62b96750a67cc9c9)
+        ;
+
+        
+    
+    
+            var marker_9922f261d0a5db8c0f6474e2305d319a = L.marker(
+                [-7.8, -77.3],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_17511062200964f2dfb19b5c91872764 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                16\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_9922f261d0a5db8c0f6474e2305d319a.setIcon(div_icon_17511062200964f2dfb19b5c91872764);
+            
+    
+            var regular_polygon_marker_d7209edb136a49f82045493c98bb89a3 = new L.RegularPolygonMarker(
+                [-3.9, -80.2],
+                {
+  "stroke": true,
+  "color": "green",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "green",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 8,
+  "numberOfSides": 3,
+  "rotation": 0,
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_7cee734f5059e881ae5d80aba4180950 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_14fa5ab075d08bcfdd7710b935152cf8 = $(`<div id="html_14fa5ab075d08bcfdd7710b935152cf8" style="width: 100.0%; height: 100.0%;">17. Cerros de Amotape</div>`)[0];
+                popup_7cee734f5059e881ae5d80aba4180950.setContent(html_14fa5ab075d08bcfdd7710b935152cf8);
+            
+        
+
+        regular_polygon_marker_d7209edb136a49f82045493c98bb89a3.bindPopup(popup_7cee734f5059e881ae5d80aba4180950)
+        ;
+
+        
+    
+    
+            var marker_811ff0d4448a5c92ddb378566eb0eef4 = L.marker(
+                [-3.9, -80.2],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_5a37c5f2bd8fb5968bc071164b0db5ce = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                17\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_811ff0d4448a5c92ddb378566eb0eef4.setIcon(div_icon_5a37c5f2bd8fb5968bc071164b0db5ce);
+            
+    
+            var regular_polygon_marker_26a5c7417b60464bdbe5fd7290a407ab = new L.RegularPolygonMarker(
+                [-10.5, -75.4],
+                {
+  "stroke": true,
+  "color": "green",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "green",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 8,
+  "numberOfSides": 3,
+  "rotation": 0,
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_0759255131d32836e99aa38c78aee72a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_46c6c5c54a401f164df53dc336415770 = $(`<div id="html_46c6c5c54a401f164df53dc336415770" style="width: 100.0%; height: 100.0%;">18. Yanachaga-Chemillén</div>`)[0];
+                popup_0759255131d32836e99aa38c78aee72a.setContent(html_46c6c5c54a401f164df53dc336415770);
+            
+        
+
+        regular_polygon_marker_26a5c7417b60464bdbe5fd7290a407ab.bindPopup(popup_0759255131d32836e99aa38c78aee72a)
+        ;
+
+        
+    
+    
+            var marker_dbbf84646699e68dc42e704334231fcb = L.marker(
+                [-10.5, -75.4],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_d62ba08873e6b5981a249355a124d7b3 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                18\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_dbbf84646699e68dc42e704334231fcb.setIcon(div_icon_d62ba08873e6b5981a249355a124d7b3);
+            
+    
+            var regular_polygon_marker_a96a8c552c76bccfb0f44c9d9d01ad5c = new L.RegularPolygonMarker(
+                [-9.3, -76.0],
+                {
+  "stroke": true,
+  "color": "green",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "green",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 8,
+  "numberOfSides": 3,
+  "rotation": 0,
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_18ab40c4c89f20516bdc4b33019b70e8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dc818cc92efbe8a55ac9ec2efb8cc61c = $(`<div id="html_dc818cc92efbe8a55ac9ec2efb8cc61c" style="width: 100.0%; height: 100.0%;">19. Tingo María</div>`)[0];
+                popup_18ab40c4c89f20516bdc4b33019b70e8.setContent(html_dc818cc92efbe8a55ac9ec2efb8cc61c);
+            
+        
+
+        regular_polygon_marker_a96a8c552c76bccfb0f44c9d9d01ad5c.bindPopup(popup_18ab40c4c89f20516bdc4b33019b70e8)
+        ;
+
+        
+    
+    
+            var marker_7c5b3fda0e48b5b3f804e0a0bd8bc33d = L.marker(
+                [-9.3, -76.0],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_eaf1253e870772d0a3a3ae5bba6a04ef = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                19\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_7c5b3fda0e48b5b3f804e0a0bd8bc33d.setIcon(div_icon_eaf1253e870772d0a3a3ae5bba6a04ef);
+            
+    
+            var regular_polygon_marker_0f398516a6463a4bf990adfe192ce8cb = new L.RegularPolygonMarker(
+                [-6.1, -78.8],
+                {
+  "stroke": true,
+  "color": "green",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "green",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 8,
+  "numberOfSides": 3,
+  "rotation": 0,
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_575dc8dd3d51789a06142da6d1760c50 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0e1dbc63ff2c916c56f413640404761d = $(`<div id="html_0e1dbc63ff2c916c56f413640404761d" style="width: 100.0%; height: 100.0%;">20. Cutervo</div>`)[0];
+                popup_575dc8dd3d51789a06142da6d1760c50.setContent(html_0e1dbc63ff2c916c56f413640404761d);
+            
+        
+
+        regular_polygon_marker_0f398516a6463a4bf990adfe192ce8cb.bindPopup(popup_575dc8dd3d51789a06142da6d1760c50)
+        ;
+
+        
+    
+    
+            var marker_0c70aa94bb953d906764b481e95be9cc = L.marker(
+                [-6.1, -78.8],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_793ee5ab115c62214eb125bd3bffd624 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                20\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_0c70aa94bb953d906764b481e95be9cc.setIcon(div_icon_793ee5ab115c62214eb125bd3bffd624);
+            
+    
+            var regular_polygon_marker_5543de90c2717e3ddaaa7cfe6601c47d = new L.RegularPolygonMarker(
+                [-11.8, -73.5],
+                {
+  "stroke": true,
+  "color": "green",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "green",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 8,
+  "numberOfSides": 3,
+  "rotation": 0,
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_e22e989ee28af932c823f453d060ae15 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7f0cc730863c6db7c5e91f77244b0ce3 = $(`<div id="html_7f0cc730863c6db7c5e91f77244b0ce3" style="width: 100.0%; height: 100.0%;">21. Otishi</div>`)[0];
+                popup_e22e989ee28af932c823f453d060ae15.setContent(html_7f0cc730863c6db7c5e91f77244b0ce3);
+            
+        
+
+        regular_polygon_marker_5543de90c2717e3ddaaa7cfe6601c47d.bindPopup(popup_e22e989ee28af932c823f453d060ae15)
+        ;
+
+        
+    
+    
+            var marker_d79d41e52134c76bdac03159c781fec8 = L.marker(
+                [-11.8, -73.5],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_aaca5c5c1e97ea5198af93852270e51d = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                21\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_d79d41e52134c76bdac03159c781fec8.setIcon(div_icon_aaca5c5c1e97ea5198af93852270e51d);
+            
+    
+            var regular_polygon_marker_3650f85db8d733d869b26588e5a02d47 = new L.RegularPolygonMarker(
+                [-4.4, -78.3],
+                {
+  "stroke": true,
+  "color": "green",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "green",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 8,
+  "numberOfSides": 3,
+  "rotation": 0,
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_00dc4d56179a865e013df69ef6cdac68 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_094c3752d4f2fb7b18c572ae3408da61 = $(`<div id="html_094c3752d4f2fb7b18c572ae3408da61" style="width: 100.0%; height: 100.0%;">22. Ichigkat Muja</div>`)[0];
+                popup_00dc4d56179a865e013df69ef6cdac68.setContent(html_094c3752d4f2fb7b18c572ae3408da61);
+            
+        
+
+        regular_polygon_marker_3650f85db8d733d869b26588e5a02d47.bindPopup(popup_00dc4d56179a865e013df69ef6cdac68)
+        ;
+
+        
+    
+    
+            var marker_d3fa2d802da0b1e9096167b8fd551c63 = L.marker(
+                [-4.4, -78.3],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_b3e04c9bfb01a3bcff24b061b6bfe28f = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                22\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_d3fa2d802da0b1e9096167b8fd551c63.setIcon(div_icon_b3e04c9bfb01a3bcff24b061b6bfe28f);
+            
+    
+            var regular_polygon_marker_e0ca4967d23401d95b4a30535ed8d551 = new L.RegularPolygonMarker(
+                [-0.7, -75.2],
+                {
+  "stroke": true,
+  "color": "green",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "green",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 8,
+  "numberOfSides": 3,
+  "rotation": 0,
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_89cae04ea751ace4d16bcc5c9741c39d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bc827362d253fbd631b7b273d54bd369 = $(`<div id="html_bc827362d253fbd631b7b273d54bd369" style="width: 100.0%; height: 100.0%;">23. Güeppi-Sekime</div>`)[0];
+                popup_89cae04ea751ace4d16bcc5c9741c39d.setContent(html_bc827362d253fbd631b7b273d54bd369);
+            
+        
+
+        regular_polygon_marker_e0ca4967d23401d95b4a30535ed8d551.bindPopup(popup_89cae04ea751ace4d16bcc5c9741c39d)
+        ;
+
+        
+    
+    
+            var marker_63b29a32c170be2762ee6f0b23c7536a = L.marker(
+                [-0.7, -75.2],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_5c1104adfbf40a4f0d672a127b703970 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                23\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_63b29a32c170be2762ee6f0b23c7536a.setIcon(div_icon_5c1104adfbf40a4f0d672a127b703970);
+            
+    
+            var regular_polygon_marker_678e124dd77ada48036655e122db462f = new L.RegularPolygonMarker(
+                [-12.21, -77.01],
+                {
+  "stroke": true,
+  "color": "orange",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "yellow",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 8,
+  "numberOfSides": 4,
+  "rotation": 0,
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_6bfa0fca539ac2961ad86c219f53ae3a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7de1b2d7c3231882d63ffdfefb607e77 = $(`<div id="html_7de1b2d7c3231882d63ffdfefb607e77" style="width: 100.0%; height: 100.0%;">24. Pantanos de Villa</div>`)[0];
+                popup_6bfa0fca539ac2961ad86c219f53ae3a.setContent(html_7de1b2d7c3231882d63ffdfefb607e77);
+            
+        
+
+        regular_polygon_marker_678e124dd77ada48036655e122db462f.bindPopup(popup_6bfa0fca539ac2961ad86c219f53ae3a)
+        ;
+
+        
+    
+    
+            var marker_cab36f883562b7b2568542188f910f3b = L.marker(
+                [-12.21, -77.01],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_5510ef98c243534d705dcd2ff0d6612f = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                24\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_cab36f883562b7b2568542188f910f3b.setIcon(div_icon_5510ef98c243534d705dcd2ff0d6612f);
+            
+    
+            var regular_polygon_marker_a70605ecdb16440eac526f676e9a2aec = new L.RegularPolygonMarker(
+                [-6.4, -79.5],
+                {
+  "stroke": true,
+  "color": "orange",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "yellow",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 8,
+  "numberOfSides": 4,
+  "rotation": 0,
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_e2427ea36675693cf55b120063580a0d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5b94cb40824b996530e39c8bc3b0c964 = $(`<div id="html_5b94cb40824b996530e39c8bc3b0c964" style="width: 100.0%; height: 100.0%;">25. Laquipampa</div>`)[0];
+                popup_e2427ea36675693cf55b120063580a0d.setContent(html_5b94cb40824b996530e39c8bc3b0c964);
+            
+        
+
+        regular_polygon_marker_a70605ecdb16440eac526f676e9a2aec.bindPopup(popup_e2427ea36675693cf55b120063580a0d)
+        ;
+
+        
+    
+    
+            var marker_59955d1e52b392e885b371913c6d6c7f = L.marker(
+                [-6.4, -79.5],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_6983a9d84667bf90ab0deac37e78be1d = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                25\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_59955d1e52b392e885b371913c6d6c7f.setIcon(div_icon_6983a9d84667bf90ab0deac37e78be1d);
+            
+    
+            var regular_polygon_marker_4836c3416ed7ad299fb0d87ff60ac430 = new L.RegularPolygonMarker(
+                [-6.3, -79.1],
+                {
+  "stroke": true,
+  "color": "orange",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "yellow",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 8,
+  "numberOfSides": 4,
+  "rotation": 0,
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_785d3f1b6d17df5a854a1503db0060f4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a68110b3e6a153345d3e41f5eb0f63a6 = $(`<div id="html_a68110b3e6a153345d3e41f5eb0f63a6" style="width: 100.0%; height: 100.0%;">26. Udima</div>`)[0];
+                popup_785d3f1b6d17df5a854a1503db0060f4.setContent(html_a68110b3e6a153345d3e41f5eb0f63a6);
+            
+        
+
+        regular_polygon_marker_4836c3416ed7ad299fb0d87ff60ac430.bindPopup(popup_785d3f1b6d17df5a854a1503db0060f4)
+        ;
+
+        
+    
+    
+            var marker_f5c0cfdc11f2512118fed1d8ada6f4da = L.marker(
+                [-6.3, -79.1],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_a1c7a5bda6f023f90c09f5b4dbd5867b = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                26\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_f5c0cfdc11f2512118fed1d8ada6f4da.setIcon(div_icon_a1c7a5bda6f023f90c09f5b4dbd5867b);
+            
+    
+            var regular_polygon_marker_7cca7ea666efb8766c490a7bf193821e = new L.RegularPolygonMarker(
+                [-6.5, -79.7],
+                {
+  "stroke": true,
+  "color": "brown",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "brown",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 8,
+  "numberOfSides": 4,
+  "rotation": 0,
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_b137cf69b495b36e4a207a0116ac4e0e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_626ee931e4f58483ea9d086ca49b34dc = $(`<div id="html_626ee931e4f58483ea9d086ca49b34dc" style="width: 100.0%; height: 100.0%;">27. Bosque de Pómac</div>`)[0];
+                popup_b137cf69b495b36e4a207a0116ac4e0e.setContent(html_626ee931e4f58483ea9d086ca49b34dc);
+            
+        
+
+        regular_polygon_marker_7cca7ea666efb8766c490a7bf193821e.bindPopup(popup_b137cf69b495b36e4a207a0116ac4e0e)
+        ;
+
+        
+    
+    
+            var marker_f875218a88d8d0d5c540d75e173ef75b = L.marker(
+                [-6.5, -79.7],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_703862053c85aa08893a25f669ad7e13 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                27\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_f875218a88d8d0d5c540d75e173ef75b.setIcon(div_icon_703862053c85aa08893a25f669ad7e13);
+            
+    
+            var regular_polygon_marker_ef192393c9d525dcbdd80896c65a488b = new L.RegularPolygonMarker(
+                [-17.1, -71.8],
+                {
+  "stroke": true,
+  "color": "brown",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "brown",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 8,
+  "numberOfSides": 4,
+  "rotation": 0,
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_0a416f4a4701a7d3a8056d2abb7c4ad1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d7efa140719507ba14516122e70962e0 = $(`<div id="html_d7efa140719507ba14516122e70962e0" style="width: 100.0%; height: 100.0%;">28. Lagunas de Mejía</div>`)[0];
+                popup_0a416f4a4701a7d3a8056d2abb7c4ad1.setContent(html_d7efa140719507ba14516122e70962e0);
+            
+        
+
+        regular_polygon_marker_ef192393c9d525dcbdd80896c65a488b.bindPopup(popup_0a416f4a4701a7d3a8056d2abb7c4ad1)
+        ;
+
+        
+    
+    
+            var marker_081a3aab5161e11b49219c3a6aa06072 = L.marker(
+                [-17.1, -71.8],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_e9758ddb5a454527d8e04fb0a594a432 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                28\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_081a3aab5161e11b49219c3a6aa06072.setIcon(div_icon_e9758ddb5a454527d8e04fb0a594a432);
+            
+    
+            var regular_polygon_marker_16b8d7554d64166a0c6c81012259e2d2 = new L.RegularPolygonMarker(
+                [-5.3, -79.3],
+                {
+  "stroke": true,
+  "color": "brown",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "brown",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 8,
+  "numberOfSides": 4,
+  "rotation": 0,
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_6c2aac6c6baa2e835eb4e225bb2a4b4b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1ad34050ca0bcc06a0a32b950a2b14aa = $(`<div id="html_1ad34050ca0bcc06a0a32b950a2b14aa" style="width: 100.0%; height: 100.0%;">29. Tabaconas</div>`)[0];
+                popup_6c2aac6c6baa2e835eb4e225bb2a4b4b.setContent(html_1ad34050ca0bcc06a0a32b950a2b14aa);
+            
+        
+
+        regular_polygon_marker_16b8d7554d64166a0c6c81012259e2d2.bindPopup(popup_6c2aac6c6baa2e835eb4e225bb2a4b4b)
+        ;
+
+        
+    
+    
+            var marker_84e112be03c1147664b340294c31a5ba = L.marker(
+                [-5.3, -79.3],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_e92d28e037c31bf74fb08639475ec82c = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                29\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_84e112be03c1147664b340294c31a5ba.setIcon(div_icon_e92d28e037c31bf74fb08639475ec82c);
+            
+    
+            var regular_polygon_marker_c58fd36d954a0e3567c4bc30157f49c0 = new L.RegularPolygonMarker(
+                [-8.7, -78.3],
+                {
+  "stroke": true,
+  "color": "brown",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "brown",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 8,
+  "numberOfSides": 4,
+  "rotation": 0,
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_2e07d9a59c3d7370c31152d320c43ab3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_773b9035707e35a388546f73b6779df1 = $(`<div id="html_773b9035707e35a388546f73b6779df1" style="width: 100.0%; height: 100.0%;">30. Calipuy</div>`)[0];
+                popup_2e07d9a59c3d7370c31152d320c43ab3.setContent(html_773b9035707e35a388546f73b6779df1);
+            
+        
+
+        regular_polygon_marker_c58fd36d954a0e3567c4bc30157f49c0.bindPopup(popup_2e07d9a59c3d7370c31152d320c43ab3)
+        ;
+
+        
+    
+    
+            var marker_de07f7c63de3407c17058b42a258b7c4 = L.marker(
+                [-8.7, -78.3],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_9daa473cc227dc445d652638ca611273 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                30\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_de07f7c63de3407c17058b42a258b7c4.setIcon(div_icon_9daa473cc227dc445d652638ca611273);
+            
+    
+            var circle_marker_bc8136728898e118ee2518c896db5ccd = L.circleMarker(
+                [-3.6, -80.5],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_f9d6a09faf118537cd9e4b86c6345917 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_86883ca6cfb412da7b03e5cecf91671e = $(`<div id="html_86883ca6cfb412da7b03e5cecf91671e" style="width: 100.0%; height: 100.0%;">31. Manglares de Tumbes</div>`)[0];
+                popup_f9d6a09faf118537cd9e4b86c6345917.setContent(html_86883ca6cfb412da7b03e5cecf91671e);
+            
+        
+
+        circle_marker_bc8136728898e118ee2518c896db5ccd.bindPopup(popup_f9d6a09faf118537cd9e4b86c6345917)
+        ;
+
+        
+    
+    
+            var marker_bf47d230c39e2fafd3d19e15ba48e67c = L.marker(
+                [-3.6, -80.5],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_e2a62c96ed33a223e2af6c69f103689f = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                31\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_bf47d230c39e2fafd3d19e15ba48e67c.setIcon(div_icon_e2a62c96ed33a223e2af6c69f103689f);
+            
+    
+            var circle_marker_24130a26c38dc825d618b30dc719c27b = L.circleMarker(
+                [-17.1, -71.8],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_b880732ffa7e558b5b45ddcee103be94 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_82c477d8dcb814cd6a85b3b5bb7c1220 = $(`<div id="html_82c477d8dcb814cd6a85b3b5bb7c1220" style="width: 100.0%; height: 100.0%;">32. Lagunas de Mejía</div>`)[0];
+                popup_b880732ffa7e558b5b45ddcee103be94.setContent(html_82c477d8dcb814cd6a85b3b5bb7c1220);
+            
+        
+
+        circle_marker_24130a26c38dc825d618b30dc719c27b.bindPopup(popup_b880732ffa7e558b5b45ddcee103be94)
+        ;
+
+        
+    
+    
+            var marker_74b542077c1eb938fd535c89d46ff454 = L.marker(
+                [-17.1, -71.8],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_6f7e1701c37a5696dc4697fdc783623e = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                32\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_74b542077c1eb938fd535c89d46ff454.setIcon(div_icon_6f7e1701c37a5696dc4697fdc783623e);
+            
+    
+            var circle_marker_e1e9fb8a9e4aa2063656cf39f2572e94 = L.circleMarker(
+                [-12.21, -77.01],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_cf9e0994e38383587f546f5642fad959 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3e15d77ef4b0085005e9e7224987b4ee = $(`<div id="html_3e15d77ef4b0085005e9e7224987b4ee" style="width: 100.0%; height: 100.0%;">33. Pantanos de Villa</div>`)[0];
+                popup_cf9e0994e38383587f546f5642fad959.setContent(html_3e15d77ef4b0085005e9e7224987b4ee);
+            
+        
+
+        circle_marker_e1e9fb8a9e4aa2063656cf39f2572e94.bindPopup(popup_cf9e0994e38383587f546f5642fad959)
+        ;
+
+        
+    
+    
+            var marker_cbe713b0e7b2591c715bd437dd51d768 = L.marker(
+                [-12.21, -77.01],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_9d5991f500379a8ebee7c09585fb5506 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                33\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_cbe713b0e7b2591c715bd437dd51d768.setIcon(div_icon_9d5991f500379a8ebee7c09585fb5506);
+            
+    
+            var circle_marker_1fba4781b1fe0a70bc2f9427b55c8623 = L.circleMarker(
+                [-13.85, -76.3],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_7035ab32e632456dc5caf517749bea50 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4ad6e2410fa84574aa35d2ea59d36023 = $(`<div id="html_4ad6e2410fa84574aa35d2ea59d36023" style="width: 100.0%; height: 100.0%;">34. Paracas</div>`)[0];
+                popup_7035ab32e632456dc5caf517749bea50.setContent(html_4ad6e2410fa84574aa35d2ea59d36023);
+            
+        
+
+        circle_marker_1fba4781b1fe0a70bc2f9427b55c8623.bindPopup(popup_7035ab32e632456dc5caf517749bea50)
+        ;
+
+        
+    
+    
+            var marker_fdc2ad998eee289dc0d3e0af8847f7d0 = L.marker(
+                [-13.85, -76.3],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_be65636729d73503f7e4331d0f8d2bef = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                34\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_fdc2ad998eee289dc0d3e0af8847f7d0.setIcon(div_icon_be65636729d73503f7e4331d0f8d2bef);
+            
+    
+            var circle_marker_286e1933f3ee54a1a7e43909ce1c546e = L.circleMarker(
+                [-5.3, -74.6],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_36cf3ddb8f1b025919f5375b1aee90e9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_edd2a5f5321b02e91c3aff272f7c33d9 = $(`<div id="html_edd2a5f5321b02e91c3aff272f7c33d9" style="width: 100.0%; height: 100.0%;">35. Pacaya-Samiria</div>`)[0];
+                popup_36cf3ddb8f1b025919f5375b1aee90e9.setContent(html_edd2a5f5321b02e91c3aff272f7c33d9);
+            
+        
+
+        circle_marker_286e1933f3ee54a1a7e43909ce1c546e.bindPopup(popup_36cf3ddb8f1b025919f5375b1aee90e9)
+        ;
+
+        
+    
+    
+            var marker_fdda551d2252101a7a4dd6597e763903 = L.marker(
+                [-5.3, -74.6],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_04050f56ac5a998700118f691a37449e = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                35\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_fdda551d2252101a7a4dd6597e763903.setIcon(div_icon_04050f56ac5a998700118f691a37449e);
+            
+    
+            var circle_marker_c92a2cdd8fd9a477c51da72d28600fda = L.circleMarker(
+                [-11.0, -76.1],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_bf818a583d6763c672043ee2a096b22e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5d64ad0a69eb1c429bbdb3a167fa024e = $(`<div id="html_5d64ad0a69eb1c429bbdb3a167fa024e" style="width: 100.0%; height: 100.0%;">36. Junín</div>`)[0];
+                popup_bf818a583d6763c672043ee2a096b22e.setContent(html_5d64ad0a69eb1c429bbdb3a167fa024e);
+            
+        
+
+        circle_marker_c92a2cdd8fd9a477c51da72d28600fda.bindPopup(popup_bf818a583d6763c672043ee2a096b22e)
+        ;
+
+        
+    
+    
+            var marker_dca7b137fc668945f1e9bc489d88b3a1 = L.marker(
+                [-11.0, -76.1],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_8a13c84567c9624381187d85fe4db3f0 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                36\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_dca7b137fc668945f1e9bc489d88b3a1.setIcon(div_icon_8a13c84567c9624381187d85fe4db3f0);
+            
+    
+            var circle_marker_59b90710ca6890d5156a0a7bd25a9b94 = L.circleMarker(
+                [-16.3, -71.1],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_61f96c476965ed273643c90e7f5c9b80 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_850efc04dc24abe4ae96655415e4336c = $(`<div id="html_850efc04dc24abe4ae96655415e4336c" style="width: 100.0%; height: 100.0%;">37. Salinas y Aguada Blanca</div>`)[0];
+                popup_61f96c476965ed273643c90e7f5c9b80.setContent(html_850efc04dc24abe4ae96655415e4336c);
+            
+        
+
+        circle_marker_59b90710ca6890d5156a0a7bd25a9b94.bindPopup(popup_61f96c476965ed273643c90e7f5c9b80)
+        ;
+
+        
+    
+    
+            var marker_b6574bea4bfcc0e7e7405d0d10b611ce = L.marker(
+                [-16.3, -71.1],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_f6bdf62a37dd652faff90417afc7758e = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                37\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_b6574bea4bfcc0e7e7405d0d10b611ce.setIcon(div_icon_f6bdf62a37dd652faff90417afc7758e);
+            
+    
+            var circle_marker_35c192c924abd499ab6b44638e0eaa08 = L.circleMarker(
+                [-13.0, -75.0],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_8bff3bbfb9b74fb914964855c8d7ffd7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9d6fb9b7860e492b627d0e1ba288a337 = $(`<div id="html_9d6fb9b7860e492b627d0e1ba288a337" style="width: 100.0%; height: 100.0%;">38. Bofedales de Huancavelica</div>`)[0];
+                popup_8bff3bbfb9b74fb914964855c8d7ffd7.setContent(html_9d6fb9b7860e492b627d0e1ba288a337);
+            
+        
+
+        circle_marker_35c192c924abd499ab6b44638e0eaa08.bindPopup(popup_8bff3bbfb9b74fb914964855c8d7ffd7)
+        ;
+
+        
+    
+    
+            var marker_8c4c3259b463f1562a278361502e8f9f = L.marker(
+                [-13.0, -75.0],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_07afd24c5898e0b38c96389e906cf95c = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                38\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_8c4c3259b463f1562a278361502e8f9f.setIcon(div_icon_07afd24c5898e0b38c96389e906cf95c);
+            
+    
+            var circle_marker_8731d1d03fbb7047b0b60facd86b2fb3 = L.circleMarker(
+                [-14.5, -74.5],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_4d9791867a23823d076f711ccd340853 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_febff55cac8b9ac48f27895449f20707 = $(`<div id="html_febff55cac8b9ac48f27895449f20707" style="width: 100.0%; height: 100.0%;">39. Laguna del Indio</div>`)[0];
+                popup_4d9791867a23823d076f711ccd340853.setContent(html_febff55cac8b9ac48f27895449f20707);
+            
+        
+
+        circle_marker_8731d1d03fbb7047b0b60facd86b2fb3.bindPopup(popup_4d9791867a23823d076f711ccd340853)
+        ;
+
+        
+    
+    
+            var marker_bc36f65efcd5b3136f23dc12654e4567 = L.marker(
+                [-14.5, -74.5],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_6bec6698c8b3755c5da1756cb947362c = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                39\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_bc36f65efcd5b3136f23dc12654e4567.setIcon(div_icon_6bec6698c8b3755c5da1756cb947362c);
+            
+    
+            var circle_marker_83fca95c3e0781ff3c0c65e8cccd4e77 = L.circleMarker(
+                [-15.2, -70.2],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_1778234c14908da956c175afe75f77e9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_760291f73fa6c036f3e5b180acae2180 = $(`<div id="html_760291f73fa6c036f3e5b180acae2180" style="width: 100.0%; height: 100.0%;">40. Laguna Arapa</div>`)[0];
+                popup_1778234c14908da956c175afe75f77e9.setContent(html_760291f73fa6c036f3e5b180acae2180);
+            
+        
+
+        circle_marker_83fca95c3e0781ff3c0c65e8cccd4e77.bindPopup(popup_1778234c14908da956c175afe75f77e9)
+        ;
+
+        
+    
+    
+            var marker_6130bf0505fd9d809939a0637bf3df73 = L.marker(
+                [-15.2, -70.2],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_fb72776c624afad4b292de4f8618b18d = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                40\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_6130bf0505fd9d809939a0637bf3df73.setIcon(div_icon_fb72776c624afad4b292de4f8618b18d);
+            
+    
+            var circle_marker_716f8c343f0a154c01504e4d8a0ab0d7 = L.circleMarker(
+                [-15.7, -70.0],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_b2da602c3114b3c5a4ffbaa461221246 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e7fbf2b87e334557b61689e661359576 = $(`<div id="html_e7fbf2b87e334557b61689e661359576" style="width: 100.0%; height: 100.0%;">41. Laguna Umayo</div>`)[0];
+                popup_b2da602c3114b3c5a4ffbaa461221246.setContent(html_e7fbf2b87e334557b61689e661359576);
+            
+        
+
+        circle_marker_716f8c343f0a154c01504e4d8a0ab0d7.bindPopup(popup_b2da602c3114b3c5a4ffbaa461221246)
+        ;
+
+        
+    
+    
+            var marker_b25fcc7be5522913c621f371ee973283 = L.marker(
+                [-15.7, -70.0],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_2f1f25d64c41ea7a91b1c007f91c0f43 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                41\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_b25fcc7be5522913c621f371ee973283.setIcon(div_icon_2f1f25d64c41ea7a91b1c007f91c0f43);
+            
+    
+            var circle_marker_ee96921b7c357b500ea94675f7f88208 = L.circleMarker(
+                [-11.7, -75.3],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_ed81d6789355a8911f4607823f18dacc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_490733bdc13405fb43d927f698dbaeb4 = $(`<div id="html_490733bdc13405fb43d927f698dbaeb4" style="width: 100.0%; height: 100.0%;">42. Laguna Paca</div>`)[0];
+                popup_ed81d6789355a8911f4607823f18dacc.setContent(html_490733bdc13405fb43d927f698dbaeb4);
+            
+        
+
+        circle_marker_ee96921b7c357b500ea94675f7f88208.bindPopup(popup_ed81d6789355a8911f4607823f18dacc)
+        ;
+
+        
+    
+    
+            var marker_5b156f4a464c5b6faf4fe2491f1b5e6a = L.marker(
+                [-11.7, -75.3],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_6dec3b98c027aa3d01ab37903c6979a5 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                42\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_5b156f4a464c5b6faf4fe2491f1b5e6a.setIcon(div_icon_6dec3b98c027aa3d01ab37903c6979a5);
+            
+    
+            var circle_marker_dedba31cfddc3c227d013f6b26f3e237 = L.circleMarker(
+                [-6.7, -76.2],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_69f96693f049127cf805ed14f6fedf50 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_00c029b0fe817585d7c16e336abae89a = $(`<div id="html_00c029b0fe817585d7c16e336abae89a" style="width: 100.0%; height: 100.0%;">43. Laguna Sauce</div>`)[0];
+                popup_69f96693f049127cf805ed14f6fedf50.setContent(html_00c029b0fe817585d7c16e336abae89a);
+            
+        
+
+        circle_marker_dedba31cfddc3c227d013f6b26f3e237.bindPopup(popup_69f96693f049127cf805ed14f6fedf50)
+        ;
+
+        
+    
+    
+            var marker_1fe945fd53e4f34b2ecb5b8ed275448a = L.marker(
+                [-6.7, -76.2],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_e04e1bf90c184c2b6da6452e3bc12915 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                43\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_1fe945fd53e4f34b2ecb5b8ed275448a.setIcon(div_icon_e04e1bf90c184c2b6da6452e3bc12915);
+            
+    
+            var circle_marker_7321c1d079c2d40d54de59f4de43f175 = L.circleMarker(
+                [-6.7, -76.2],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_ec82aab19d380ec0346001cb171ae3d0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_af3c5c97dee797a73db2e6b2993b92e0 = $(`<div id="html_af3c5c97dee797a73db2e6b2993b92e0" style="width: 100.0%; height: 100.0%;">44. Laguna Azul</div>`)[0];
+                popup_ec82aab19d380ec0346001cb171ae3d0.setContent(html_af3c5c97dee797a73db2e6b2993b92e0);
+            
+        
+
+        circle_marker_7321c1d079c2d40d54de59f4de43f175.bindPopup(popup_ec82aab19d380ec0346001cb171ae3d0)
+        ;
+
+        
+    
+    
+            var marker_6b0e09dd0239fa4f5f09b35922bde192 = L.marker(
+                [-6.7, -76.2],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_1352fe4f75831a09eb1c7848ae647aa3 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                44\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_6b0e09dd0239fa4f5f09b35922bde192.setIcon(div_icon_1352fe4f75831a09eb1c7848ae647aa3);
+            
+    
+            var marker_750b3e9131c484b11cf0f767ebb04a25 = L.marker(
+                [-9.3, -77.6],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var icon_697331fcf170c97455cb13f919142ff4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5f7b9d6f2e40b02dc9cd1b91be4a1dd6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_12636f003ec673e0eb0e935031215cec = $(`<div id="html_12636f003ec673e0eb0e935031215cec" style="width: 100.0%; height: 100.0%;">45. Huascarán</div>`)[0];
+                popup_5f7b9d6f2e40b02dc9cd1b91be4a1dd6.setContent(html_12636f003ec673e0eb0e935031215cec);
+            
+        
+
+        marker_750b3e9131c484b11cf0f767ebb04a25.bindPopup(popup_5f7b9d6f2e40b02dc9cd1b91be4a1dd6)
+        ;
+
+        
+    
+    
+                marker_750b3e9131c484b11cf0f767ebb04a25.setIcon(icon_697331fcf170c97455cb13f919142ff4);
+            
+    
+            var marker_a2b6fda5a7c4d01dc60d66b4273bb63e = L.marker(
+                [-9.3, -77.6],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_6427ce476204c6125c25be997b0ece18 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                45\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_a2b6fda5a7c4d01dc60d66b4273bb63e.setIcon(div_icon_6427ce476204c6125c25be997b0ece18);
+            
+    
+            var marker_9f06304fd154c93e11fca55e733df57e = L.marker(
+                [-12.2, -71.7],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var icon_1216e40fa9337ebaadd44a2db5e57e75 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a927ccd824140cf11283c00683e2f5c8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5228f3f39667de8daadcb48976dccae9 = $(`<div id="html_5228f3f39667de8daadcb48976dccae9" style="width: 100.0%; height: 100.0%;">46. Manu</div>`)[0];
+                popup_a927ccd824140cf11283c00683e2f5c8.setContent(html_5228f3f39667de8daadcb48976dccae9);
+            
+        
+
+        marker_9f06304fd154c93e11fca55e733df57e.bindPopup(popup_a927ccd824140cf11283c00683e2f5c8)
+        ;
+
+        
+    
+    
+                marker_9f06304fd154c93e11fca55e733df57e.setIcon(icon_1216e40fa9337ebaadd44a2db5e57e75);
+            
+    
+            var marker_d57ee623e8028978c7550dd788fa796c = L.marker(
+                [-12.2, -71.7],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_b06032578a6409c98e219ee1181d2ed4 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                46\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_d57ee623e8028978c7550dd788fa796c.setIcon(div_icon_b06032578a6409c98e219ee1181d2ed4);
+            
+    
+            var marker_43b73447737753eff129da492c46fe80 = L.marker(
+                [-13.1631, -72.545],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var icon_2295b015760009c27544e1ff57e3eab7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_03471b32dec964cdd940bfb343458be9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a18b99a0bad3b8ba5b8962e8b52a5138 = $(`<div id="html_a18b99a0bad3b8ba5b8962e8b52a5138" style="width: 100.0%; height: 100.0%;">47. Machu Picchu</div>`)[0];
+                popup_03471b32dec964cdd940bfb343458be9.setContent(html_a18b99a0bad3b8ba5b8962e8b52a5138);
+            
+        
+
+        marker_43b73447737753eff129da492c46fe80.bindPopup(popup_03471b32dec964cdd940bfb343458be9)
+        ;
+
+        
+    
+    
+                marker_43b73447737753eff129da492c46fe80.setIcon(icon_2295b015760009c27544e1ff57e3eab7);
+            
+    
+            var marker_1ac4725f9c5f1c40eabf52c75d8317e2 = L.marker(
+                [-13.1631, -72.545],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_09fb89ea5bc89776cefa72431648d4c3 = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                47\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_1ac4725f9c5f1c40eabf52c75d8317e2.setIcon(div_icon_09fb89ea5bc89776cefa72431648d4c3);
+            
+    
+            var marker_19730e2f882866915be68420b055c221 = L.marker(
+                [-7.8, -77.3],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var icon_66ee493bc0a47b271937436c91025878 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cb91888e32d688e2af11880c7c48083d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_94c9669cd5180112fd54a6fc5db85b0e = $(`<div id="html_94c9669cd5180112fd54a6fc5db85b0e" style="width: 100.0%; height: 100.0%;">48. Río Abiseo</div>`)[0];
+                popup_cb91888e32d688e2af11880c7c48083d.setContent(html_94c9669cd5180112fd54a6fc5db85b0e);
+            
+        
+
+        marker_19730e2f882866915be68420b055c221.bindPopup(popup_cb91888e32d688e2af11880c7c48083d)
+        ;
+
+        
+    
+    
+                marker_19730e2f882866915be68420b055c221.setIcon(icon_66ee493bc0a47b271937436c91025878);
+            
+    
+            var marker_34c01244e90692408fa5bc22ce240e82 = L.marker(
+                [-7.8, -77.3],
+                {
+}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+            var div_icon_bfef5840a8eaa4f0160756de14e9d48b = L.divIcon({
+  "html": "\u003cdiv style=\"\n                font-size: 9pt;\n                color: black;\n                font-weight: bold\"\u003e\n                48\n            \u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+                marker_34c01244e90692408fa5bc22ce240e82.setIcon(div_icon_bfef5840a8eaa4f0160756de14e9d48b);
+            
+    
+            var circle_marker_ae7eb61fcea7bad9749f734ce5ebc868 = L.circleMarker(
+                [-12.0464, -77.0428],
+                {"bubblingMouseEvents": true, "color": "black", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "black", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 3}
+            ).addTo(map_fa10f701af56beefca9ec2333158e660);
+        
+    
+        var popup_d30be671bdf390a8b25dcc916039bf62 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_25079b837cb4afe71329e99998768f5c = $(`<div id="html_25079b837cb4afe71329e99998768f5c" style="width: 100.0%; height: 100.0%;">Lima</div>`)[0];
+                popup_d30be671bdf390a8b25dcc916039bf62.setContent(html_25079b837cb4afe71329e99998768f5c);
+            
+        
+
+        circle_marker_ae7eb61fcea7bad9749f734ce5ebc868.bindPopup(popup_d30be671bdf390a8b25dcc916039bf62)
+        ;
+
+        
+    
+</script>
+</html>
